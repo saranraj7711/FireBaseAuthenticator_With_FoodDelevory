@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "649315009656",
+    "project_id": "foody-41f8e",
+    "storage_bucket": "foody-41f8e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649315009656:android:e8c4a3de569ea0d512598d",
+        "android_client_info": {
+          "package_name": "com.example.food"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "649315009656-do8t8ujvllrguvjep5fk7djra10qmuvl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxNbeKltEZv55W44vB1M0D6SHvxKKmGRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "649315009656-do8t8ujvllrguvjep5fk7djra10qmuvl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
